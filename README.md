@@ -41,13 +41,7 @@ With the server running, follow these steps on either platform.
 
 1. Open [the local dashboard](http://127.0.0.1:8000/). Select **Sign in / Create account**, then **Create account** to set up a local workspace. Use a test address such as `you@example.test` and a password of at least 12 characters.
 2. Select **New experiment**. Enter a name such as `Quickstart` and the experiment ID `quickstart`. Keep the default variants, 50% treatment traffic, and `conversion` as the primary event. Select **Create draft**, then **Launch** for that experiment under **Experiments**.
-3. Save the sample below as `quickstart.csv`. Open **Data ingestion**, select **Quickstart**, choose the file under **Import CSV batch**, then select **Import and assign**. The row for `visitor-2` adds an assignment with no conversion.
-
-   ```csv
-   user_id,event_id,event_type,value
-   visitor-1,event-1,conversion,1
-   visitor-2,,,
-   ```
+3. Download [quickstart.csv](docs/quickstart.csv) and save it locally. Open **Data ingestion**, select **Quickstart**, choose the file under **Import CSV batch**, then select **Import and assign**. The row for `visitor-2` adds an assignment with no conversion.
 
 4. In **Overview**, select **Quickstart**. The report should show two participants and one conversion. This small sample demonstrates the workflow. Run a properly sized experiment before drawing conclusions about lift.
 
